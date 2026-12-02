@@ -1,13 +1,10 @@
 📂 Project Structure
 
-python-eda-cohort-analysis/
-├── notebooks/
-│   └── Retention_&_Cohort_Analysis.ipynb   # Main Google Colab notebook with code & charts
-├── docs/
-│   └── index.html                          # Exported HTML report / dashboard
-├── requirements.txt                        # Python libraries used in the project
-└── README.md
-
+* notebooks/Retention_&_Cohort_Analysis.ipynb — Main Google Colab notebook with code & charts
+* docs/index.html — Exported HTML report / dashboard
+* data/client_base.xlsx — E-commerce dataset (orders and customers sheets)
+* requirements.txt — Python libraries used in the project
+* README.md — Project overview and documentation
 
 
 🛠️ What Was Done in Google Colab

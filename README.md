@@ -30,7 +30,10 @@ The analysis uses a clean e-commerce dataset (`df_orders`) containing **11,904 o
 | `items_count` | Number of items in the order (mean: `2.64`) |
 | `delivery_days` | Order delivery duration in days (mean: `4.85`) |
 | `order_status` | Current status of the order |
- Open in Google Colab https://drive.google.com/drive/folders/1nT42I2f6jdKGU9VNm_2L8sfOJgCi-5-o?hl=uk-UA
+
+
+
+Open HTML report 
 ## Repository Structure
 
 ```text

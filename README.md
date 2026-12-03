@@ -35,7 +35,7 @@ The analysis uses a clean e-commerce dataset (`df_orders`) containing **11,904 o
 python-eda-cohort-analysis/
 ├── README.md
 ├── data/
-│   └── orders.csv
+│   └── client_base.xlsx
 ├── docs/
 │   └── index.html
 └── notebooks/
@@ -67,7 +67,7 @@ Based on the analyzed 2025 dataset (11,904 orders, 3,000 unique users):
 
 * **Data Completeness & Repeat Behavior:** The dataset has zero missing values. Out of 11,904 orders, there are 3,000 unique customers and 8,904 repeat purchase rows, confirming strong repeat buying activity.
 * **Customer Acquisition Peak:** New user acquisition peaked sharply in **July 2025 (452 new users)** compared to 175–317 users in other months, gradually tapering down to **175 users in December 2025**.
-* **Revenue & Order Volume Surge:** Monthly revenue and order volume peaked in summer, reaching **$176,536** in July and **$179,603** in August (with a record **1,409 orders** in August), up from $71,546 (554 orders) in January 2025.
+* **Revenue & Order Volume Surge:** Monthly revenue and order volume peaked in summer, reaching **$176,556** in July and **$179,603** in August (with a record **1,409 orders** in August), up from $71,546 (554 orders) in January 2025.
 * **Strong Month-1 Retention:** On average, **50% to 58%** of customers return in the first month after registration (e.g., **54.9%** for the July cohort and a peak of **60.5%** for the September cohort). By Month 3, retention stabilizes at **30–38%** before gradually declining.
 * **Cumulative Revenue Leaders:** Most cohort revenue is generated within the first **3–4 months** of a customer's lifecycle. The **July 2025 cohort** generated the highest cumulative revenue (**$259,783** over 6 months), followed by the **January 2025 cohort** (**$190,411** over 12 months).
 
@@ -81,4 +81,4 @@ Based on the analyzed 2025 dataset (11,904 orders, 3,000 unique users):
 
 * `notebooks/retention_&_cohort_analysis.ipynb` — complete Python notebook with EDA, cohort calculations, heatmaps, and conclusions
 * `docs/index.html` — final interactive HTML dashboard
-* `data/orders.csv` — e-commerce dataset (11,904 orders, 3,000 users)
+* `data/client_base.xlsx` — e-commerce dataset (11,904 orders, 3,000 users)

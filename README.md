@@ -4,6 +4,8 @@
 
 This project presents an Exploratory Data Analysis (EDA) and cohort retention study of e-commerce customer behavior and sales dynamics throughout 2025 using Python. The analysis covers data quality validation, feature engineering, new customer acquisition tracking, monthly revenue and order trends, cohort retention matrices (both user counts and percentage rates), cumulative cohort revenue, and an interactive HTML dashboard.
 
+Open in Googl Colab https://colab.research.google.com/drive/1yKeCA38LTUXiBW5GK2Lv3A57gkasBQvj
+
 ## Tools
 
 * **Python**
@@ -28,7 +30,7 @@ The analysis uses a clean e-commerce dataset (`df_orders`) containing **11,904 o
 | `items_count` | Number of items in the order (mean: `2.64`) |
 | `delivery_days` | Order delivery duration in days (mean: `4.85`) |
 | `order_status` | Current status of the order |
-
+ Open in Google Colab https://drive.google.com/drive/folders/1nT42I2f6jdKGU9VNm_2L8sfOJgCi-5-o?hl=uk-UA
 ## Repository Structure
 
 ```text

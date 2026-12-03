@@ -33,7 +33,7 @@ The analysis uses a clean e-commerce dataset (`df_orders`) containing **11,904 o
 
 
 
-Open HTML report 
+Open HTML report https://iren76025-ctrl.github.io/python-eda-cohort-analysis/
 ## Repository Structure
 
 ```text
